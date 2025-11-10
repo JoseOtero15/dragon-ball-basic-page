@@ -1,0 +1,16 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+
+.feedback {
+  margin: 0;
+  padding: 1rem 1.5rem;
+  background: rgba(15, 4, 36, 0.65);
+  border: 1px dashed rgba(255, 255, 255, 0.35);
+  border-radius: 18px;
+  color: rgba(255, 255, 255, 0.9);
+  line-height: 1.6;
+}
+

@@ -1,0 +1,210 @@
+@import url('https://fonts.googleapis.com/css2?family=Bangers&family=Roboto:wght@300;400;500;700&display=swap');
+
+.app {
+  min-height: 100vh;
+  padding: 2.5rem;
+  background: radial-gradient(circle at top, #ff8e53, #fe6b8b 35%, #311847 75%);
+  color: #fdfcff;
+  font-family: 'Roboto', system-ui, sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.header {
+  text-align: center;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.tagline {
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.8);
+  margin-bottom: 0.75rem;
+}
+
+.title {
+  font-family: 'Bangers', cursive;
+  font-size: clamp(2.5rem, 4vw, 4rem);
+  text-shadow: 0 8px 0 rgba(0, 0, 0, 0.2);
+  margin: 0;
+}
+
+.subtitle {
+  max-width: 640px;
+  margin: 0.5rem auto 0;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.content {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 380px);
+  gap: 2rem;
+  align-items: start;
+}
+
+.cardsSection,
+.detailSection {
+  background: rgba(18, 7, 42, 0.55);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 24px;
+  padding: 1.75rem;
+  box-shadow: 0 24px 40px rgba(0, 0, 0, 0.35);
+  position: sticky;
+  top: 2rem;
+  align-self: start;
+}
+
+.sectionTitle {
+  font-family: 'Bangers', cursive;
+  font-size: 1.8rem;
+  margin: 0 0 1.25rem;
+  letter-spacing: 0.05em;
+  color: #ffe066;
+}
+
+.detailCard,
+.placeholderCard {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.detailHeader {
+  display: flex;
+  gap: 1.25rem;
+  align-items: center;
+}
+
+.detailImageWrapper {
+  flex: 0 0 150px;
+  height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 18px;
+  border: 3px solid #ffe066;
+  background: radial-gradient(circle at center, rgba(255, 224, 102, 0.25), rgba(30, 10, 40, 0.85));
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.35);
+  overflow: hidden;
+}
+
+.detailImage {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  border-radius: 18px;
+}
+
+.detailInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+}
+
+.detailName {
+  font-family: 'Bangers', cursive;
+  font-size: 2rem;
+  margin: 0;
+  color: #fdfcff;
+  text-shadow: 0 6px 0 rgba(0, 0, 0, 0.25);
+}
+
+.detailText {
+  margin: 0;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.detailText span {
+  color: #ffe066;
+}
+
+.detailWarning {
+  margin: 0;
+  padding: 0.4rem 0.6rem;
+  border-radius: 12px;
+  background: rgba(255, 160, 160, 0.16);
+  color: #ffdddd;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border: 1px solid rgba(255, 160, 160, 0.35);
+  width: fit-content;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.invokeButton {
+  padding: 0.75rem 1.75rem;
+  border-radius: 999px;
+  border: none;
+  background: linear-gradient(135deg, #ffe066, #ff922b);
+  color: #320a28;
+  font-family: 'Bangers', cursive;
+  font-size: 1.25rem;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  transition: transform 200ms ease, box-shadow 200ms ease;
+}
+
+.invokeButton:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 16px 28px rgba(255, 146, 43, 0.45);
+}
+
+.helperText {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.6;
+}
+
+@media (max-width: 1120px) {
+  .content {
+    grid-template-columns: 1fr;
+  }
+
+  .detailSection {
+    order: -1;
+    position: static;
+  }
+}
+
+@media (max-width: 768px) {
+  .app {
+    padding: 1.5rem;
+  }
+
+  .detailHeader {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .detailImageWrapper {
+    width: 180px;
+    height: 180px;
+  }
+
+  .detailImage {
+    width: 100%;
+    height: 100%;
+  }
+
+  .detailInfo {
+    align-items: center;
+  }
+
+  .actions {
+    justify-content: center;
+  }
+}
+
